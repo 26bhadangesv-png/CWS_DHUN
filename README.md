@@ -25,4 +25,4 @@ DHUN is a music recommendation website that helps users discover songs according
 3. Member 3 – Dakshmeet Oberoi
 
 ## Website
-[Click here to view our website](PASTE_WEBSITE_LINK_HERE)
+[Click here to view our website](https://26bhadangesv-png.github.io/CWS_DHUN/)
